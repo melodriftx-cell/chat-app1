@@ -1,0 +1,4 @@
+body { font-family: Arial, Helvetica, sans-serif; margin:0; background:#eef2f5; }
+.auth { width:420px; margin:60px auto; padding:20px; background:white; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,0.06); text-align:center; }
+.auth input { width:100%; padding:10px; margin:8px 0; box-sizing:border-box; }
+.auth button { padding:10px 16px; }
